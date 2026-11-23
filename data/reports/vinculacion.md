@@ -1,8 +1,8 @@
 # Vinculacion Transfermarkt <-> API-Football
 
 - Jugadores Transfermarkt: 50,149
-- Jugadores API-Football: 53,763
-- Vinculados: 29,056 (fecha: 28,708, nombre: 348)
+- Jugadores API-Football: 53,804
+- Vinculados: 29,058 (fecha: 28,710, nombre: 348)
 
 ## Cobertura por liga Transfermarkt (jugadores activos)
 
@@ -27,7 +27,7 @@
 | TS1                                    |       615 |            88.6 |
 | L1                                     |       610 |            93.8 |
 | UKR1                                   |       610 |            78.2 |
-| BE1                                    |       567 |            93.7 |
+| BE1                                    |       567 |            93.8 |
 | RU1                                    |       560 |            89.1 |
 | COL1                                   |       550 |            92   |
 | GR1                                    |       515 |            87.6 |
@@ -45,54 +45,54 @@
 
 |   api_liga |   jugadores |   pct_vinculado |
 |-----------:|------------:|----------------:|
-|         72 |        2025 |            23.1 |
-|        129 |        1924 |             3.3 |
-|        128 |        1847 |            61.1 |
-|        239 |        1664 |            43.8 |
-|         40 |        1652 |            51.9 |
-|        253 |        1630 |            66.1 |
-|        203 |        1586 |            85.4 |
-|        141 |        1562 |            43.5 |
-|        136 |        1510 |            46.3 |
-|        307 |        1332 |            57.7 |
-|         89 |        1327 |            39.9 |
+|         72 |        2015 |            22.9 |
+|        129 |        1923 |             3.3 |
+|        128 |        1848 |            61.3 |
+|        239 |        1663 |            43.7 |
+|         40 |        1650 |            52   |
+|        253 |        1632 |            66.2 |
+|        203 |        1583 |            85.3 |
+|        141 |        1563 |            43.6 |
+|        136 |        1518 |            46.3 |
+|         89 |        1332 |            40.1 |
+|        307 |        1330 |            57.6 |
+|         71 |        1314 |            61.9 |
 |        283 |        1313 |            62.6 |
-|         71 |        1308 |            61.9 |
-|        106 |        1274 |            64.7 |
-|        286 |        1256 |            63.9 |
-|         98 |        1211 |            65.3 |
-|         62 |        1196 |            41.6 |
-|        265 |        1175 |             9.4 |
-|        242 |        1158 |             7.3 |
-|        281 |        1091 |            10.8 |
-|         79 |        1083 |            47   |
-|         95 |        1078 |            46.8 |
-|        345 |        1061 |            68.6 |
-|        333 |        1059 |            81.3 |
-|        113 |        1040 |            64.4 |
-|        235 |        1033 |            84.3 |
-|        197 |        1005 |            85.4 |
-|        103 |         999 |            54.8 |
-|        144 |         997 |            80.8 |
-|        135 |         995 |            81.7 |
-|        292 |         990 |            53.6 |
-|        262 |         944 |            68.4 |
+|        106 |        1272 |            64.5 |
+|        286 |        1264 |            64.1 |
+|         62 |        1211 |            41.8 |
+|         98 |        1210 |            65.3 |
+|        265 |        1184 |             9.6 |
+|        242 |        1168 |             7.4 |
+|        281 |        1087 |            10.7 |
+|         79 |        1085 |            47.1 |
+|        113 |        1082 |            63.4 |
+|         95 |        1077 |            46.8 |
+|        345 |        1062 |            68.6 |
+|        333 |        1060 |            81.2 |
+|        235 |        1031 |            84.3 |
+|        197 |         997 |            85.5 |
+|        103 |         996 |            55   |
+|        292 |         992 |            53.6 |
+|        135 |         991 |            81.8 |
+|        144 |         989 |            80.8 |
+|        262 |         943 |            68.4 |
 |        270 |         924 |             7.7 |
-|         94 |         923 |            81.6 |
-|        263 |         896 |             6.5 |
-|        140 |         885 |            78.5 |
-|         39 |         864 |            89.1 |
-|        210 |         841 |            59.8 |
-|         88 |         827 |            80.4 |
-|        179 |         819 |            87.1 |
-|         61 |         817 |            79.1 |
-|        207 |         704 |            64.8 |
+|         94 |         917 |            81.4 |
+|        263 |         900 |             6.8 |
+|        140 |         884 |            78.4 |
+|         39 |         861 |            89.1 |
+|        210 |         843 |            60   |
+|         88 |         819 |            80.2 |
+|        179 |         818 |            87   |
+|         61 |         813 |            79   |
 |        218 |         703 |            66.3 |
-|         78 |         695 |            83.9 |
+|        207 |         701 |            64.8 |
+|         78 |         691 |            83.8 |
 |        119 |         673 |            83.4 |
 |        250 |         668 |             2.8 |
-|        188 |         644 |            71.6 |
-|        252 |         506 |            13.2 |
+|        188 |         649 |            71.2 |
+|        252 |         506 |            13.4 |
 |       1032 |          41 |             7.3 |
 |        268 |           8 |            75   |
 
@@ -100,37 +100,37 @@
 
 | puntaje     |   pares |
 |:------------|--------:|
-| (0.6, 0.7]  |     362 |
-| (0.7, 0.8]  |    2105 |
-| (0.8, 0.9]  |    6100 |
-| (0.9, 1.01] |   20489 |
+| (0.6, 0.7]  |     368 |
+| (0.7, 0.8]  |    2136 |
+| (0.8, 0.9]  |    6072 |
+| (0.9, 1.01] |   20482 |
 
 ## Muestra para revision manual (zona dudosa 0.62-0.75)
 
-| nombre_tm                | nombre_af                             |   puntaje |   s_nombre |   s_pais |   s_club | metodo   |
-|:-------------------------|:--------------------------------------|----------:|-----------:|---------:|---------:|:---------|
-| Pavel Gaszczyk           | pavel gaszczyk                        |      0.62 |       1    |      0   |      0.5 | fecha    |
-| Kleiton Cuéllar          | klieton david cuellar gamboa          |      0.74 |       0.62 |      1   |      1   | fecha    |
-| Vasilios Nikolakoulis    | vasileios nikolakoulis                |      0.69 |       0.8  |      1   |      0   | fecha    |
-| Tomas Holes              | tomas holes                           |      0.72 |       1    |      0   |      0.5 | fecha    |
-| Stepan Sebrle            | stepan sebrle                         |      0.68 |       1    |      0   |      0.5 | fecha    |
-| Eun-woo Jeong            | eun woo jung                          |      0.63 |       0.7  |      0   |      1   | fecha    |
-| Gonzalo Paz              | gonzalo ezequiel paz                  |      0.72 |       0.95 |      0.5 |      0   | fecha    |
-| Ivan Basic               | ivan basic                            |      0.73 |       1    |      0   |      0.5 | fecha    |
-| David Jurásek            | david jurasek                         |      0.72 |       1    |      0   |      0.5 | fecha    |
-| San Jeong                | san jeong                             |      0.65 |       1    |      0   |      0   | fecha    |
-| Sam Cleall-Harding       | samuel harding                        |      0.65 |       0.58 |      1   |      0.5 | fecha    |
-| Georgios Kyriakopoulos   | giorgos kiriakopoulos                 |      0.68 |       0.6  |      1   |      1   | fecha    |
-| Jakub Reznicek           | jakub reznicek                        |      0.72 |       1    |      0   |      0.5 | fecha    |
-| Martin Suchomel          | martin suchomel                       |      0.73 |       1    |      0   |      0.5 | fecha    |
-| Aleksa Djurasovic        | aleksa urasovic                       |      0.68 |       0.79 |      0   |      1   | fecha    |
-| Marko Johansson          | marko johansson                       |      0.75 |       1    |      0.5 |      0   | fecha    |
-| Hugo Jan Backovsky       | hugo jan backovsky                    |      0.73 |       1    |      0   |      0.5 | fecha    |
-| Lukas Moudry             | lukas moudry                          |      0.68 |       1    |      0   |      0.5 | fecha    |
-| Adel Anzimati-Aboudou    | adel anzimati aboudou                 |      0.72 |       1    |      0   |      0.5 | fecha    |
-| Tincho Conde             | martin conde gomez                    |      0.69 |       0.53 |      1   |      1   | fecha    |
-| Josh Maja                | joshua erowoli orisunmihare oluwaseun |      0.68 |       0.69 |      1   |      0   | fecha    |
-| Freddie Ladapo           | olayinka fredrick oladotun ladapo     |      0.67 |       0.67 |      1   |      0   | fecha    |
-| Konstantinos Karagiannis | constantinos karagiannis              |      0.75 |       0.91 |      1   |      0   | fecha    |
-| Joe Bryan                | joseph edward bryan                   |      0.67 |       0.68 |      1   |      0   | fecha    |
-| Bong-soo Kim             | bong soo kim                          |      0.65 |       1    |      0   |      0   | fecha    |
+| nombre_tm            | nombre_af                       |   puntaje |   s_nombre |   s_pais |   s_club | metodo   |
+|:---------------------|:--------------------------------|----------:|-----------:|---------:|---------:|:---------|
+| Gi-min Kwon          | gi min kwon                     |      0.75 |       1    |        0 |     1    | fecha    |
+| Marek Naskos         | marek naskos                    |      0.68 |       1    |        0 |     0.5  | fecha    |
+| Yuriy Kopyna         | yurii kopyna                    |      0.73 |       0.83 |        1 |     0.5  | fecha    |
+| Pedro Mateus         | pedro leonardo goncalves mateus |      0.65 |       1    |        0 |     0    | fecha    |
+| Vlad Morar           | vladut calin morar              |      0.7  |       0.73 |        1 |     0    | fecha    |
+| Martin Ambler        | martin ambler                   |      0.63 |       1    |        0 |     0.5  | fecha    |
+| Leon Guwara          | leon guwara                     |      0.65 |       1    |        0 |     0    | fecha    |
+| Darius Randell       | alisa randell                   |      0.69 |       0.53 |        1 |     1    | fecha    |
+| Viktor Baier         | viktor baier                    |      0.68 |       1    |        0 |     0.5  | fecha    |
+| Tim Civeja           | tim civeja                      |      0.65 |       1    |        0 |     0    | fecha    |
+| Milan Skoda          | milan skoda                     |      0.72 |       1    |        0 |     0.5  | fecha    |
+| Tomas Necid          | tomas necid                     |      0.65 |       1    |        0 |     0    | fecha    |
+| David Dundjerski     | david dunerski                  |      0.7  |       0.62 |        1 |     0.5  | fecha    |
+| Mykhaylo Shershen    | mykhailo shershen               |      0.74 |       0.79 |        1 |     0    | fecha    |
+| Kerim Alajbegovic    | kerim sam alajbegovic           |      0.68 |       0.96 |        0 |     1    | fecha    |
+| Matej Hanousek       | matej hanousek                  |      0.7  |       1    |        0 |     0.33 | fecha    |
+| Filip Vecheta        | filip vecheta                   |      0.7  |       1    |        0 |     1    | fecha    |
+| Tom Hill             | thomas daniel hill              |      0.67 |       0.49 |        1 |     1    | fecha    |
+| Mohamed Al-Thani     | mohammed fuad ibrahim al thani  |      0.72 |       0.63 |        1 |     0.5  | fecha    |
+| Tony Springett       | anthony gary springett          |      0.66 |       0.84 |        0 |     1    | fecha    |
+| Thiago Gigena        | thiago gael gigena ruiz         |      0.72 |       0.95 |        0 |     1    | fecha    |
+| Charalampos Makridis | charalambos makridis            |      0.72 |       0.77 |        1 |     0    | fecha    |
+| Venaque              | pedro henrique venaque barbosa  |      0.72 |       0.95 |        1 |     0    | fecha    |
+| Oleg Bilyk           | oleh bilyk                      |      0.73 |       0.78 |        1 |     0    | fecha    |
+| Tomas Hübschman      | tomas hubschman                 |      0.65 |       1    |        0 |     0    | fecha    |
