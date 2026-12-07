@@ -1,46 +1,46 @@
 # Modelo de valor de mercado (modulo A)
 
-- Jugadores: 13,562 (con rendimiento de API-Football: 13,562)
+- Jugadores: 13,615 (con rendimiento de API-Football: 13,615)
 - Validacion cruzada 5 particiones, predicciones fuera de muestra
-- R2 en log(valor): **0.814** (linea base solo-liga: 0.399)
-- Error absoluto mediano: **44.5%** del valor
+- R2 en log(valor): **0.810** (linea base solo-liga: 0.398)
+- Error absoluto mediano: **45.1%** del valor
 
 ## Error por liga (top 15 por jugadores)
 
 | current_club_domestic_competition_id   |   jugadores |   error_mediano_pct |
 |:---------------------------------------|------------:|--------------------:|
-| ARG1                                   |         778 |                55.3 |
-| MLS1                                   |         660 |                47   |
-| GB1                                    |         586 |                47.6 |
-| IT1                                    |         548 |                55.8 |
-| BRA1                                   |         542 |                46.9 |
-| ES1                                    |         510 |                48.6 |
-| FR1                                    |         473 |                60.3 |
-| L1                                     |         463 |                43.6 |
-| NL1                                    |         458 |                52.2 |
-| JAP1                                   |         457 |                27.8 |
-| PO1                                    |         440 |                63.5 |
-| MEX1                                   |         437 |                45.9 |
-| TR1                                    |         426 |                53.7 |
-| COL1                                   |         424 |                35   |
-| PL1                                    |         424 |                38.3 |
+| ARG1                                   |         782 |                57.3 |
+| MLS1                                   |         661 |                48.1 |
+| GB1                                    |         587 |                46.8 |
+| IT1                                    |         550 |                56.2 |
+| BRA1                                   |         543 |                51.9 |
+| ES1                                    |         512 |                51.2 |
+| FR1                                    |         472 |                65.7 |
+| L1                                     |         465 |                43.7 |
+| NL1                                    |         460 |                49.4 |
+| JAP1                                   |         457 |                29.4 |
+| PO1                                    |         444 |                64   |
+| MEX1                                   |         437 |                45.6 |
+| TR1                                    |         429 |                54.1 |
+| COL1                                   |         425 |                32.9 |
+| PL1                                    |         425 |                40.6 |
 
 ## Top 15 infravalorados (todas las ligas, valor >= 500K)
 
-| name                   | current_club_name                | sub_position       |   edad |   market_value_in_eur |   valor_estimado |   brecha |
-|:-----------------------|:---------------------------------|:-------------------|-------:|----------------------:|-----------------:|---------:|
-| İrfan Can Eğribayat    | Fenerbahce                       | Goalkeeper         |     28 |               1200000 |          3.6e+06 |      200 |
-| Alessandro Gabrielloni | Como 1907                        | Centre-Forward     |     32 |                500000 |          1.5e+06 |      200 |
-| Djibril Coulibaly      | OGC Nice                         | Central Midfield   |     18 |               1000000 |          3e+06   |      200 |
-| Tyrese Spicer          | Orlando City Soccer Club         | Left Winger        |     26 |                500000 |          1.5e+06 |      200 |
-| Gaoussou Diarra        | Feyenoord Rotterdam              | Left Winger        |     24 |               1700000 |          5.1e+06 |      200 |
-| Mohammed Abu Al-Shamat | Al-Qadsiah Saudi Football Club   | Right-Back         |     24 |               1800000 |          5.4e+06 |      200 |
-| Fabian Rieder          | Stade Rennais FC                 | Attacking Midfield |     25 |              12000000 |          3.6e+07 |      200 |
-| Ziyad Al-Johani        | Al-Ahli Saudi Football Club      | Defensive Midfield |     25 |                800000 |          2.4e+06 |      200 |
-| Daniel Luna            | RCD Mallorca                     | Attacking Midfield |     23 |                600000 |          1.8e+06 |      200 |
-| Christopher Olivier    | VfB Stuttgart                    | Right-Back         |     21 |                500000 |          1.5e+06 |      200 |
-| Zé Vitor               | Esporte Clube Vitória            | Central Midfield   |     26 |                500000 |          1.5e+06 |      200 |
-| Pedro Santos           | FC Famalicão                     | Right Winger       |     24 |                600000 |          1.8e+06 |      200 |
-| Ayumu Yokoyama         | KRC Genk                         | Left Winger        |     24 |               1500000 |          4.5e+06 |      200 |
-| Dodi                   | Grêmio Foot-Ball Porto Alegrense | Defensive Midfield |     31 |                700000 |          2.1e+06 |      200 |
-| Alessandro Romano      | Associazione Sportiva Roma       | Defensive Midfield |     20 |                500000 |          1.5e+06 |      200 |
+| name                      | current_club_name                  | sub_position       |   edad |   market_value_in_eur |   valor_estimado |   brecha |
+|:--------------------------|:-----------------------------------|:-------------------|-------:|----------------------:|-----------------:|---------:|
+| Wouter George             | Oud-Heverlee Leuven                | Central Midfield   |     25 |                700000 |          2.1e+06 |      200 |
+| Luuk de Jong              | FC Porto                           | Centre-Forward     |     36 |                500000 |          1.5e+06 |      200 |
+| Ali Majrashi              | Al-Ahli Saudi Football Club        | Right-Back         |     27 |               1400000 |          4.2e+06 |      200 |
+| Alieu Njie                | Torino FC                          | Left Winger        |     21 |               3000000 |          9e+06   |      200 |
+| Konstantinos Chrysopoulos | Athlitiki Enosi Konstantinoupoleos | Centre-Back        |     23 |                600000 |          1.8e+06 |      200 |
+| Sabino                    | São Paulo Futebol Clube            | Centre-Back        |     30 |               1000000 |          3e+06   |      200 |
+| Gabin Bernardeau          | OGC Nice                           | Attacking Midfield |     21 |               1200000 |          3.6e+06 |      200 |
+| Amando Lapage             | KVC Westerlo                       | Centre-Back        |     22 |                800000 |          2.4e+06 |      200 |
+| Aitor Mañas               | Deportivo Alavés                   | Centre-Forward     |     24 |                600000 |          1.8e+06 |      200 |
+| Stefan Gudelj             | Red Star Belgrade                  | Centre-Back        |     20 |               1000000 |          3e+06   |      200 |
+| João Rego                 | SL Benfica                         | Attacking Midfield |     21 |               3000000 |          9e+06   |      200 |
+| Dailon Livramento         | Hellas Verona                      | Centre-Forward     |     25 |                800000 |          2.4e+06 |      200 |
+| Paul Smyth                | Queens Park Rangers                | Right Winger       |     29 |                800000 |          2.4e+06 |      200 |
+| Kota Takai                | Tottenham Hotspur                  | Centre-Back        |     22 |               5000000 |          1.5e+07 |      200 |
+| Thomas Keller             | 1. Fußballclub Heidenheim 1846     | Centre-Back        |     27 |                600000 |          1.8e+06 |      200 |

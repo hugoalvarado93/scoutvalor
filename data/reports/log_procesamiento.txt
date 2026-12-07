@@ -1,72 +1,72 @@
-|        242 |        1165 |             7.4 |
-|        281 |        1077 |            10.7 |
-|        345 |        1071 |            68.8 |
-|         79 |        1067 |            46.7 |
-|        113 |        1066 |            62.9 |
-|        333 |        1057 |            81   |
-|         95
+|        242 |        1143 |             6.9 |
+|        113 |        1090 |            62.1 |
+|        281 |        1080 |            10.5 |
+|         95 |        1076 |            46.5 |
+|         79 |        1074 |            46.5 |
+|        345 |        1072 |            68.7 |
+|        333
 # Modelo de valor de mercado (modulo A)
 
-- Jugadores: 13,562 (con rendimiento de API-Football: 13,562)
+- Jugadores: 13,615 (con rendimiento de API-Football: 13,615)
 - Validacion cruzada 5 particiones, predicciones fuera de muestra
-- R2 en log(valor): **0.814** (linea base solo-liga: 0.399)
-- Error absoluto mediano: **44.5%** del valor
+- R2 en log(valor): **0.810** (linea base solo-liga: 0.398)
+- Error absoluto mediano: **45.1%** del valor
 
 ## Error por liga (top 15 por jugadores)
 
 | current_club_domestic_competition_id   |   jugadores |   error_mediano_pct |
 |:---------------------------------------|------------:|--------------------:|
-| ARG1                                   |         778 |                55.3 |
-| MLS1                                   |         660 |                47   |
-| GB1                                    |         586 |                47.6 |
-| IT1                                    |         548 |                55.8 |
-| BRA1                                   |         542 |                46.9 |
-| ES1                                    |         510 |                48.6 |
-| FR1                                    |         473 |                60.3 |
-| L1                                     |         463 |                43.6 |
-| NL1                                    |         458 |                52.2 |
-| JAP1                                   |         457 |                27.8 |
-| PO1                                    |         440 |                63.5 |
-| MEX1                                   |         437 |                45.9 |
-| TR1                                    |         426 |                53.7 |
-| COL1                                   |         424 |                35   |
-| PL1                                    |         424 |                38.3 |
+| ARG1                                   |         782 |                57.3 |
+| MLS1                                   |         661 |                48.1 |
+| GB1                                    |         587 |                46.8 |
+| IT1                                    |         550 |                56.2 |
+| BRA1                                   |         543 |                51.9 |
+| ES1                                    |         512 |                51.2 |
+| FR1                                    |         472 |                65.7 |
+| L1                                     |         465 |                43.7 |
+| NL1                                    |         460 |                49.4 |
+| JAP1                                   |         457 |                29.4 |
+| PO1                                    |         444 |                64   |
+| MEX1                                   |         437 |                45.6 |
+| TR1                                    |         429 |                54.1 |
+| COL1                                   |         425 |                32.9 |
+| PL1                                    |         425 |                40.6 |
 
 ## Top 15 infravalorados (todas las ligas, valor >= 500K)
 
-| name                   | current_club_name                | sub_position       |   edad |   market_value_in_eur |   valor_estimado |   brecha |
-|:-----------------------|:---------------------------------|:-------------------|-------:|----------------------:|-----------------:|---------:|
-| İrfan Can Eğribayat    | Fenerbahce                       | Goalkeeper         |     28 |               1200000 |          3.6e+06 |      200 |
-| Alessandro Gabrielloni | Como 1907                        | Centre-Forward     |     32 |                500000 |          1.5e+06 |      200 |
-| Djibril Coulibaly      | OGC Nice                         | Central Midfield   |     18 |               1000000 |          3e+06   |      200 |
-| Tyrese Spicer          | Orlando City Soccer Club         | Left Winger        |     26 |                500000 |          1.5e+06 |      200 |
-| Gaoussou Diarra        | Feyenoord Rotterdam              | Left Winger        |     24 |               1700000 |          5.1e+06 |      200 |
-| Mohammed Abu Al-Shamat | Al-Qadsiah Saudi Football Club   | Right-Back         |     24 |               1800000 |          5.4e+06 |      200 |
-| Fabian Rieder          | Stade Rennais FC                 | Attacking Midfield |     25 |              12000000 |          3.6e+07 |      200 |
-| Ziyad Al-Johani        | Al-Ahli Saudi Football Club      | Defensive Midfield |     25 |                800000 |          2.4e+06 |      200 |
-| Daniel Luna            | RCD Mallorca                     | Attacking Midfield |     23 |                600000 |          1.8e+06 |      200 |
-| Christopher Olivier    | VfB Stuttgart                    | Right-Back         |     21 |                500000 |          1.5e+06 |      200 |
-| Zé Vitor               | Esporte Clube Vitória            | Central Midfield   |     26 |                500000 |          1.5e+06 |      200 |
-| Pedro Santos           | FC Famalicão                     | Right Winger       |     24 |                600000 |          1.8e+06 |      200 |
-| Ayumu Yokoyama         | KRC Genk                         | Left Winger        |     24 |               1500000 |          4.5e+06 |      200 |
-| Dodi                   | Grêmio Foot-Ball Porto Alegrense | Defensive Midfield |     31 |                700000 |          2.1e+06 |      200 |
-| Alessandro Romano      | Associazione Sportiva Roma       | Defensive Midfield |     20 |                500000 |          1.5e+06 |      200 |
-Club actualizado por traspaso reciente: 1443 jugadores
+| name                      | current_club_name                  | sub_position       |   edad |   market_value_in_eur |   valor_estimado |   brecha |
+|:--------------------------|:-----------------------------------|:-------------------|-------:|----------------------:|-----------------:|---------:|
+| Wouter George             | Oud-Heverlee Leuven                | Central Midfield   |     25 |                700000 |          2.1e+06 |      200 |
+| Luuk de Jong              | FC Porto                           | Centre-Forward     |     36 |                500000 |          1.5e+06 |      200 |
+| Ali Majrashi              | Al-Ahli Saudi Football Club        | Right-Back         |     27 |               1400000 |          4.2e+06 |      200 |
+| Alieu Njie                | Torino FC                          | Left Winger        |     21 |               3000000 |          9e+06   |      200 |
+| Konstantinos Chrysopoulos | Athlitiki Enosi Konstantinoupoleos | Centre-Back        |     23 |                600000 |          1.8e+06 |      200 |
+| Sabino                    | São Paulo Futebol Clube            | Centre-Back        |     30 |               1000000 |          3e+06   |      200 |
+| Gabin Bernardeau          | OGC Nice                           | Attacking Midfield |     21 |               1200000 |          3.6e+06 |      200 |
+| Amando Lapage             | KVC Westerlo                       | Centre-Back        |     22 |                800000 |          2.4e+06 |      200 |
+| Aitor Mañas               | Deportivo Alavés                   | Centre-Forward     |     24 |                600000 |          1.8e+06 |      200 |
+| Stefan Gudelj             | Red Star Belgrade                  | Centre-Back        |     20 |               1000000 |          3e+06   |      200 |
+| João Rego                 | SL Benfica                         | Attacking Midfield |     21 |               3000000 |          9e+06   |      200 |
+| Dailon Livramento         | Hellas Verona                      | Centre-Forward     |     25 |                800000 |          2.4e+06 |      200 |
+| Paul Smyth                | Queens Park Rangers                | Right Winger       |     29 |                800000 |          2.4e+06 |      200 |
+| Kota Takai                | Tottenham Hotspur                  | Centre-Back        |     22 |               5000000 |          1.5e+07 |      200 |
+| Thomas Keller             | 1. Fußballclub Heidenheim 1846     | Centre-Back        |     27 |                600000 |          1.8e+06 |      200 |
+Club actualizado por traspaso reciente: 1449 jugadores
 resumen.json: 0.00 MB
 ligas.json: 0.00 MB
 clubes.json: 0.05 MB
 jugadores.json: 3.29 MB
 paises.json: 0.01 MB
 movimientos.json: 0.00 MB
-j/*.json: 59.64 MB
-{"fecha_datos": "2026-11-30", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-07", "jugadores": 22292, "ligas": 47, "equipos": 840, "con_valor_estimado": 13562}
+j/*.json: 63.01 MB
+{"fecha_datos": "2026-12-07", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-14", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}
 Traspasos etiquetados: 42,252 | tasa de exito 0.146
 AUC logistica 0.746 | AUC gradient boosting 0.788
 modelo_c.json: 0.01 MB
 clubes_ctx.json: 0.25 MB
 ligas_ctx.json: 0.00 MB
 xi.json: 0.42 MB
-perfiles.json: 0.83 MB
+perfiles.json: 0.84 MB
 pares_ligas.json: 0.06 MB
 min_ult.json: 0.22 MB
 # Modelo de exito de fichajes (modulo C)
@@ -77,4 +77,4 @@ min_ult.json: 0.22 MB
 - Regresion logistica (publicada): AUC 0.746, Brier 0.112
 - Gradient boosting (referencia): AUC 0.788, Brier 0.107
 
-{"resumen": {"fecha_datos": "2026-11-30", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-07", "jugadores": 22292, "ligas": 47, "equipos": 840, "con_valor_estimado": 13562}, "fuentes": {"transfermarkt": {"players": 50149, "player_valuations": 656301, "transfers": 175165, "appearances": 1894350, "game_lineups": 3179016, "games": 88958, "clubs": 796, "competitions": 65}, "api_football": {"jugadores_temporada": 211183, "plantillas_actuales": 31529, "traspasos": 342989, "equipos": 852, "ligas": 644}}, "vinculacion": {"tm": 50149, "af": 53863, "vinculados": 29061, "por_fecha": 28713, "por_nombre": 348, "activos": 22292, "activos_vinculados": 17795, "umbral": 0.62, "pesos": {"nombre": 0.55, "nacionalidad": 0.2, "club": 0.15, "estatura": 0.1}, "por_liga": [["ARG1", 954, 96.1], ["MLS1", 856, 94.0], ["GB1", 826, 92.4], ["IT1", 770, 88.1], ["ES1", 748, 89.3], ["JAP1", 740, 86.2], ["TR1", 726, 87.1], ["BRA1", 706, 93.3], ["MEX1", 674, 89.5], ["FR1", 673, 87.1], ["NL1", 645, 91.5], ["SER1", 636, 82.7], ["RO1", 630, 86.3], ["SA1", 616, 83.4], ["PO1", 615, 97.1], ["PL1", 615, 92.8], ["TS1", 615, 88.6], ["L1", 610, 93.8], ["UKR1", 610, 78.2], ["BE1", 567, 93.8], ["RU1", 560, 89.1], ["COL1", 550, 92.0], ["GR1", 515, 87.6], ["SE1", 457, 88.8], ["SC1", 453, 92.9], ["RSK1", 452, 78.3], ["C1", 435, 83.0], ["NO1", 424, 90.1], ["KR1", 421, 85.5], ["AUS1", 411, 79.8], ["A1", 400, 95.2], ["DK1", 396, 88.4]], "bandas": [["0.60-0.70", 364], ["0.70-0.80", 2094], ["0.80-0.90", 6100], ["0.90-1.00", 20503]], "ejemplos": [{"tm": "Germán Berterame", "af": "german berterame", "puntaje": 1.0, "s_nombre": 1.0, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Savinho", "af": "savio moreira de oliveira", "puntaje": 0.682, "s_nombre": 0.453, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}, {"tm": "Equi Fernández", "af": "ignacio ezequiel agustin fernandez carballo", "puntaje": 0.81, "s_nombre": 0.655, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Matt Grimes", "af": "matthew jacob grimes", "puntaje": 0.87, "s_nombre": 0.793, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}]}, "valor": {"n": 13562, "radar": 12409, "r2": 0.814, "r2_base": 0.399, "mae_pct": 44.5, "en_tope": 3.9, "importancia": [["Club", 0.5433], ["Liga", 0.0829], ["Edad", 0.0782], ["Trayectoria de valor", 0.0551], ["Minutos y titularidad", 0.0498], ["Selección nacional", 0.0377], ["Contrato", 0.0235], ["Producción ofensiva", 0.0
+{"resumen": {"fecha_datos": "2026-12-07", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-14", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}, "fuentes": {"transfermarkt": {"players": 50149, "player_valuations": 656301, "transfers": 175165, "appearances": 1894350, "game_lineups": 3179016, "games": 88958, "clubs": 796, "competitions": 65}, "api_football": {"jugadores_temporada": 226262, "plantillas_actuales": 32264, "traspasos": 343692, "equipos": 853, "ligas": 644}}, "vinculacion": {"tm": 50149, "af": 53970, "vinculados": 29072, "por_fecha": 28724, "por_nombre": 348, "activos": 22292, "activos_vinculados": 17806, "umbral": 0.62, "pesos": {"nombre": 0.55, "nacionalidad": 0.2, "club": 0.15, "estatura": 0.1}, "por_liga": [["ARG1", 954, 96.1], ["MLS1", 856, 94.0], ["GB1", 826, 92.4], ["IT1", 770, 88.1], ["ES1", 748, 89.4], ["JAP1", 740, 86.2], ["TR1", 726, 87.2], ["BRA1", 706, 93.3], ["MEX1", 674, 89.5], ["FR1", 673, 87.1], ["NL1", 645, 91.5], ["SER1", 636, 82.7], ["RO1", 630, 86.3], ["SA1", 616, 83.4], ["PO1", 615, 97.1], ["PL1", 615, 92.8], ["TS1", 615, 88.6], ["L1", 610, 93.8], ["UKR1", 610, 78.2], ["BE1", 567, 93.8], ["RU1", 560, 89.1], ["COL1", 550, 92.0], ["GR1", 515, 87.6], ["SE1", 457, 89.1], ["SC1", 453, 92.9], ["RSK1", 452, 79.2], ["C1", 435, 83.0], ["NO1", 424, 90.3], ["KR1", 421, 85.5], ["AUS1", 411, 80.0], ["A1", 400, 95.2], ["DK1", 396, 88.4]], "bandas": [["0.60-0.70", 363], ["0.70-0.80", 2080], ["0.80-0.90", 6105], ["0.90-1.00", 20524]], "ejemplos": [{"tm": "Germán Berterame", "af": "german berterame", "puntaje": 1.0, "s_nombre": 1.0, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Savinho", "af": "savio moreira de oliveira", "puntaje": 0.682, "s_nombre": 0.453, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}, {"tm": "Equi Fernández", "af": "ignacio ezequiel agustin fernandez carballo", "puntaje": 0.81, "s_nombre": 0.655, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Matt Grimes", "af": "matthew jacob grimes", "puntaje": 0.87, "s_nombre": 0.793, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}]}, "valor": {"n": 13615, "radar": 12526, "r2": 0.81, "r2_base": 0.398, "mae_pct": 45.1, "en_tope": 4.2, "importancia": [["Club", 0.5494], ["Liga", 0.084], ["Edad", 0.0708], ["Trayectoria de valor", 0.0634], ["Minutos y titularidad", 0.049], ["Selección nacional", 0.0389], ["Contrato", 0.0273], ["Calificación", 0.0162], ["Pr
