@@ -1,15 +1,3 @@
-|        242 |        1143 |             6.9 |
-|        113 |        1090 |            62.1 |
-|        281 |        1080 |            10.5 |
-|         95 |        1076 |            46.5 |
-|         79 |        1074 |            46.5 |
-|        345 |        1072 |            68.7 |
-|        333
-# Modelo de valor de mercado (modulo A)
-
-- Jugadores: 13,615 (con rendimiento de API-Football: 13,615)
-- Validacion cruzada 5 particiones, predicciones fuera de muestra
-- R2 en log(valor): **0.810** (linea base solo-liga: 0.398)
 - Error absoluto mediano: **45.1%** del valor
 
 ## Error por liga (top 15 por jugadores)
@@ -18,14 +6,14 @@
 |:---------------------------------------|------------:|--------------------:|
 | ARG1                                   |         782 |                57.3 |
 | MLS1                                   |         661 |                48.1 |
-| GB1                                    |         587 |                46.8 |
+| GB1                                    |         587 |                46.5 |
 | IT1                                    |         550 |                56.2 |
-| BRA1                                   |         543 |                51.9 |
-| ES1                                    |         512 |                51.2 |
+| BRA1                                   |         543 |                51.8 |
+| ES1                                    |         512 |                51.1 |
 | FR1                                    |         472 |                65.7 |
 | L1                                     |         465 |                43.7 |
 | NL1                                    |         460 |                49.4 |
-| JAP1                                   |         457 |                29.4 |
+| JAP1                                   |         457 |                29.3 |
 | PO1                                    |         444 |                64   |
 | MEX1                                   |         437 |                45.6 |
 | TR1                                    |         429 |                54.1 |
@@ -34,23 +22,23 @@
 
 ## Top 15 infravalorados (todas las ligas, valor >= 500K)
 
-| name                      | current_club_name                  | sub_position       |   edad |   market_value_in_eur |   valor_estimado |   brecha |
-|:--------------------------|:-----------------------------------|:-------------------|-------:|----------------------:|-----------------:|---------:|
-| Wouter George             | Oud-Heverlee Leuven                | Central Midfield   |     25 |                700000 |          2.1e+06 |      200 |
-| Luuk de Jong              | FC Porto                           | Centre-Forward     |     36 |                500000 |          1.5e+06 |      200 |
-| Ali Majrashi              | Al-Ahli Saudi Football Club        | Right-Back         |     27 |               1400000 |          4.2e+06 |      200 |
-| Alieu Njie                | Torino FC                          | Left Winger        |     21 |               3000000 |          9e+06   |      200 |
-| Konstantinos Chrysopoulos | Athlitiki Enosi Konstantinoupoleos | Centre-Back        |     23 |                600000 |          1.8e+06 |      200 |
-| Sabino                    | São Paulo Futebol Clube            | Centre-Back        |     30 |               1000000 |          3e+06   |      200 |
-| Gabin Bernardeau          | OGC Nice                           | Attacking Midfield |     21 |               1200000 |          3.6e+06 |      200 |
-| Amando Lapage             | KVC Westerlo                       | Centre-Back        |     22 |                800000 |          2.4e+06 |      200 |
-| Aitor Mañas               | Deportivo Alavés                   | Centre-Forward     |     24 |                600000 |          1.8e+06 |      200 |
-| Stefan Gudelj             | Red Star Belgrade                  | Centre-Back        |     20 |               1000000 |          3e+06   |      200 |
-| João Rego                 | SL Benfica                         | Attacking Midfield |     21 |               3000000 |          9e+06   |      200 |
-| Dailon Livramento         | Hellas Verona                      | Centre-Forward     |     25 |                800000 |          2.4e+06 |      200 |
-| Paul Smyth                | Queens Park Rangers                | Right Winger       |     29 |                800000 |          2.4e+06 |      200 |
-| Kota Takai                | Tottenham Hotspur                  | Centre-Back        |     22 |               5000000 |          1.5e+07 |      200 |
-| Thomas Keller             | 1. Fußballclub Heidenheim 1846     | Centre-Back        |     27 |                600000 |          1.8e+06 |      200 |
+| name              | current_club_name             | sub_position     |   edad |   market_value_in_eur |   valor_estimado |   brecha |
+|:------------------|:------------------------------|:-----------------|-------:|----------------------:|-----------------:|---------:|
+| Ali Majrashi      | Al-Ahli Saudi Football Club   | Right-Back       |     27 |               1400000 |         4.2e+06  |      200 |
+| Florent Muslija   | Fortuna Düsseldorf            | Left Winger      |     28 |               1800000 |         5.4e+06  |      200 |
+| Wouter George     | Oud-Heverlee Leuven           | Central Midfield |     25 |                700000 |         2.1e+06  |      200 |
+| Lucas Freitas     | Club de Regatas Vasco da Gama | Centre-Back      |     26 |               1000000 |         3e+06    |      200 |
+| Daouda Weidmann   | FC Twente Enschede            | Central Midfield |     23 |                750000 |         2.25e+06 |      200 |
+| Branimir Mlacic   | Udinese Calcio                | Centre-Back      |     20 |               5000000 |         1.5e+07  |      200 |
+| David Otorbi      | Valencia CF                   | Right Winger     |     19 |                500000 |         1.5e+06  |      200 |
+| Sam Silvera       | Middlesbrough FC              | Left Winger      |     26 |               1500000 |         4.5e+06  |      200 |
+| Rasmus Holten     | Sportsklubben Brann           | Centre-Back      |     22 |                500000 |         1.5e+06  |      200 |
+| Oleksandr Yatsyk  | Dynamo Kyiv                   | Central Midfield |     24 |               1000000 |         3e+06    |      200 |
+| Justin Ellis      | Orlando City Soccer Club      | Centre-Forward   |     19 |                500000 |         1.5e+06  |      200 |
+| Billy van Duijl   | AZ Alkmaar                    | Centre-Back      |     21 |               1500000 |         4.5e+06  |      200 |
+| Serhat Öztaşdelen | Kocaelispor                   | Goalkeeper       |     22 |                600000 |         1.8e+06  |      200 |
+| Niek Schiks       | PSV Eindhoven                 | Goalkeeper       |     23 |                500000 |         1.5e+06  |      200 |
+| Luis Hasa         | SSC Napoli                    | Central Midfield |     23 |               2000000 |         6e+06    |      200 |
 Club actualizado por traspaso reciente: 1449 jugadores
 resumen.json: 0.00 MB
 ligas.json: 0.00 MB
@@ -59,7 +47,19 @@ jugadores.json: 3.29 MB
 paises.json: 0.01 MB
 movimientos.json: 0.00 MB
 j/*.json: 63.01 MB
-{"fecha_datos": "2026-12-07", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-14", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}
+{"fecha_datos": "2026-12-15", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-21", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
 Traspasos etiquetados: 42,252 | tasa de exito 0.146
 AUC logistica 0.746 | AUC gradient boosting 0.788
 modelo_c.json: 0.01 MB
@@ -77,4 +77,4 @@ min_ult.json: 0.22 MB
 - Regresion logistica (publicada): AUC 0.746, Brier 0.112
 - Gradient boosting (referencia): AUC 0.788, Brier 0.107
 
-{"resumen": {"fecha_datos": "2026-12-07", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-14", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}, "fuentes": {"transfermarkt": {"players": 50149, "player_valuations": 656301, "transfers": 175165, "appearances": 1894350, "game_lineups": 3179016, "games": 88958, "clubs": 796, "competitions": 65}, "api_football": {"jugadores_temporada": 226262, "plantillas_actuales": 32264, "traspasos": 343692, "equipos": 853, "ligas": 644}}, "vinculacion": {"tm": 50149, "af": 53970, "vinculados": 29072, "por_fecha": 28724, "por_nombre": 348, "activos": 22292, "activos_vinculados": 17806, "umbral": 0.62, "pesos": {"nombre": 0.55, "nacionalidad": 0.2, "club": 0.15, "estatura": 0.1}, "por_liga": [["ARG1", 954, 96.1], ["MLS1", 856, 94.0], ["GB1", 826, 92.4], ["IT1", 770, 88.1], ["ES1", 748, 89.4], ["JAP1", 740, 86.2], ["TR1", 726, 87.2], ["BRA1", 706, 93.3], ["MEX1", 674, 89.5], ["FR1", 673, 87.1], ["NL1", 645, 91.5], ["SER1", 636, 82.7], ["RO1", 630, 86.3], ["SA1", 616, 83.4], ["PO1", 615, 97.1], ["PL1", 615, 92.8], ["TS1", 615, 88.6], ["L1", 610, 93.8], ["UKR1", 610, 78.2], ["BE1", 567, 93.8], ["RU1", 560, 89.1], ["COL1", 550, 92.0], ["GR1", 515, 87.6], ["SE1", 457, 89.1], ["SC1", 453, 92.9], ["RSK1", 452, 79.2], ["C1", 435, 83.0], ["NO1", 424, 90.3], ["KR1", 421, 85.5], ["AUS1", 411, 80.0], ["A1", 400, 95.2], ["DK1", 396, 88.4]], "bandas": [["0.60-0.70", 363], ["0.70-0.80", 2080], ["0.80-0.90", 6105], ["0.90-1.00", 20524]], "ejemplos": [{"tm": "Germán Berterame", "af": "german berterame", "puntaje": 1.0, "s_nombre": 1.0, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Savinho", "af": "savio moreira de oliveira", "puntaje": 0.682, "s_nombre": 0.453, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}, {"tm": "Equi Fernández", "af": "ignacio ezequiel agustin fernandez carballo", "puntaje": 0.81, "s_nombre": 0.655, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Matt Grimes", "af": "matthew jacob grimes", "puntaje": 0.87, "s_nombre": 0.793, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}]}, "valor": {"n": 13615, "radar": 12526, "r2": 0.81, "r2_base": 0.398, "mae_pct": 45.1, "en_tope": 4.2, "importancia": [["Club", 0.5494], ["Liga", 0.084], ["Edad", 0.0708], ["Trayectoria de valor", 0.0634], ["Minutos y titularidad", 0.049], ["Selección nacional", 0.0389], ["Contrato", 0.0273], ["Calificación", 0.0162], ["Pr
+{"resumen": {"fecha_datos": "2026-12-15", "corte_transfermarkt": "2026-06-12", "proxima": "2026-12-21", "jugadores": 22292, "ligas": 47, "equipos": 841, "con_valor_estimado": 13615}, "fuentes": {"transfermarkt": {"players": 50149, "player_valuations": 656301, "transfers": 175165, "appearances": 1894350, "game_lineups": 3179016, "games": 88958, "clubs": 796, "competitions": 65}, "api_football": {"jugadores_temporada": 226262, "plantillas_actuales": 32264, "traspasos": 343692, "equipos": 853, "ligas": 644}}, "vinculacion": {"tm": 50149, "af": 53970, "vinculados": 29072, "por_fecha": 28724, "por_nombre": 348, "activos": 22292, "activos_vinculados": 17806, "umbral": 0.62, "pesos": {"nombre": 0.55, "nacionalidad": 0.2, "club": 0.15, "estatura": 0.1}, "por_liga": [["ARG1", 954, 96.1], ["MLS1", 856, 94.0], ["GB1", 826, 92.4], ["IT1", 770, 88.1], ["ES1", 748, 89.4], ["JAP1", 740, 86.2], ["TR1", 726, 87.2], ["BRA1", 706, 93.3], ["MEX1", 674, 89.5], ["FR1", 673, 87.1], ["NL1", 645, 91.5], ["SER1", 636, 82.7], ["RO1", 630, 86.3], ["SA1", 616, 83.4], ["PO1", 615, 97.1], ["PL1", 615, 92.8], ["TS1", 615, 88.6], ["L1", 610, 93.8], ["UKR1", 610, 78.2], ["BE1", 567, 93.8], ["RU1", 560, 89.1], ["COL1", 550, 92.0], ["GR1", 515, 87.6], ["SE1", 457, 89.1], ["SC1", 453, 92.9], ["RSK1", 452, 79.2], ["C1", 435, 83.0], ["NO1", 424, 90.3], ["KR1", 421, 85.5], ["AUS1", 411, 80.0], ["A1", 400, 95.2], ["DK1", 396, 88.4]], "bandas": [["0.60-0.70", 363], ["0.70-0.80", 2080], ["0.80-0.90", 6105], ["0.90-1.00", 20524]], "ejemplos": [{"tm": "Germán Berterame", "af": "german berterame", "puntaje": 1.0, "s_nombre": 1.0, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Savinho", "af": "savio moreira de oliveira", "puntaje": 0.682, "s_nombre": 0.453, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}, {"tm": "Equi Fernández", "af": "ignacio ezequiel agustin fernandez carballo", "puntaje": 0.81, "s_nombre": 0.655, "s_pais": 1.0, "s_club": 1.0, "s_altura": 1.0, "metodo": "fecha"}, {"tm": "Matt Grimes", "af": "matthew jacob grimes", "puntaje": 0.87, "s_nombre": 0.793, "s_pais": 1.0, "s_club": 1.0, "s_altura": 0.833, "metodo": "fecha"}]}, "valor": {"n": 13615, "radar": 12526, "r2": 0.81, "r2_base": 0.398, "mae_pct": 45.1, "en_tope": 4.2, "importancia": [["Club", 0.5497], ["Liga", 0.0842], ["Edad", 0.0709], ["Trayectoria de valor", 0.0634], ["Minutos y titularidad", 0.0484], ["Selección nacional", 0.0389], ["Contrato", 0.0272], ["Calificación", 0.0163], ["
