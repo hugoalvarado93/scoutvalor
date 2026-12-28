@@ -1,15 +1,15 @@
 
- ⛅️ wrangler 4.176.2
+ ⛅️ wrangler 4.177.0
 ────────────────────
-Uploading... (259/274)
-Uploading... (264/274)
-Uploading... (269/274)
+Uploading... (9/274)
+Uploading... (97/274)
+Uploading... (185/274)
 Uploading... (274/274)
-✨ Success! Uploaded 15 files (259 already uploaded) (1.85 sec)
+✨ Success! Uploaded 265 files (9 already uploaded) (4.52 sec)
 
 ✨ Uploading _headers
 🌎 Deploying...
-✨ Deployment complete! Take a peek over at https://22a1f3f4.scoutvalor.pages.dev
+✨ Deployment complete! Take a peek over at https://add3c225.scoutvalor.pages.dev
 ok
 scoutvalor.app active active active
 www.scoutvalor.app active active active
